@@ -14,8 +14,10 @@
         <DataGrid x:Name="dataGrid" Grid.Column="1">
             
         </DataGrid>
-        <ComboBox x:Name="comboBox" Grid.Column="0">
-            
-        </ComboBox>
+        <StackPanel Grid.Column="0">
+            <Label Content="Cím: "/>
+            <TextBox x:Name="cim" Margin="5"/>
+            <Button Content="Betöltés" Margin="5" Click="betolt"/>
+        </StackPanel>
     </Grid>
 </Window>

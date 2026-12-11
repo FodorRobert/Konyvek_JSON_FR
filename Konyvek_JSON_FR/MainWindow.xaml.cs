@@ -20,9 +20,13 @@ namespace Konyvek_JSON_FR
     /// </summary>
     public partial class MainWindow : Window
     {
+        List<Konyv> konyvek = new List<Konyv>();
+
         public MainWindow()
         {
             InitializeComponent();
         }
+
+        
     }
 }

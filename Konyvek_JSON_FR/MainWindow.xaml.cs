@@ -12,6 +12,8 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using System.IO;
+using System.Text.Json;
 
 namespace Konyvek_JSON_FR
 {
@@ -27,6 +29,22 @@ namespace Konyvek_JSON_FR
             InitializeComponent();
         }
 
-        
+        private void betolt(object sender, RoutedEventArgs e)
+        {
+            string fajl = File.ReadAllText("konyvek.json");
+            konyvek = JsonSerializer.Deserialize<List<Konyv>>(fajl);
+            dataGrid.ItemsSource = konyvek;
+        }
+
+        private void torol(object sender, RoutedEventArgs e)
+        {
+            if (dataGrid.SelectedItem != null)
+            {
+                konyvek.Remove((Konyv)dataGrid.SelectedItem);
+                dataGrid.ItemsSource = null;
+                dataGrid.ItemsSource = konyvek;
+            }
+        }
+
     }
 }

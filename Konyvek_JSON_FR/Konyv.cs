@@ -8,7 +8,9 @@ namespace Konyvek_JSON_FR
 {
     public class Konyv
     {
-        public Konyv(string cim, string[] szerzok, object kiado, int oldalszam, string[] kategoriak, int ar, bool elkeszult)
+        public Konyv() { }
+
+        public Konyv(string cim, string[] szerzok, Kiado kiado, int oldalszam, string[] kategoriak, int ar, bool elkeszult)
         {
             this.cim = cim;
             this.szerzok = szerzok;
@@ -19,12 +21,12 @@ namespace Konyvek_JSON_FR
             this.elkeszult = elkeszult;
         }
 
-        private string cim { get; set; }
-        private string[] szerzok { get; set; }
-        private object kiado { get; set; }
-        private int oldalszam { get; set; }
-        private string[] kategoriak { get; set; }
-        private int ar { get; set; }
-        private bool elkeszult { get; set; }
+        public string cim { get; set; }
+        public string[] szerzok { get; set; }
+        public Kiado kiado { get; set; }
+        public int oldalszam { get; set; }
+        public string[] kategoriak { get; set; }
+        public int ar { get; set; }
+        public bool elkeszult { get; set; }
     }
 }

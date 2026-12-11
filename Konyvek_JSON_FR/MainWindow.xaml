@@ -18,6 +18,7 @@
             <Label Content="Cím: "/>
             <TextBox x:Name="cim" Margin="5"/>
             <Button Content="Betöltés" Margin="5" Click="betolt"/>
+            <Button Content="Törlés" Margin="5" Click="torol"/>
         </StackPanel>
     </Grid>
 </Window>
